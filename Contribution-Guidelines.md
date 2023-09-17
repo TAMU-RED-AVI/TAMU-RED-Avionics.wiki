@@ -30,7 +30,7 @@ Firstly, please review our [Code of Conduct](Code-of-Conduct). By participating 
 - Clone the repository to your local machine.
 - Create a new branch from `main` for your work.
 
-For more information on getting started, check our [Getting Started Guide](GitHub Desktop Getting Started Guide).
+For more information on getting started, check our [Getting Started Guide](GitHub-Desktop-Getting-Started-Guide).
 
 ---
 
