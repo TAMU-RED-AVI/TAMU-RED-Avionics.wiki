@@ -48,5 +48,6 @@ For frequently asked questions, please visit the [FAQ](FAQ.md) page.
 ## Contact
 For any questions, concerns, or general inquiries, please contact:
 
-- Team Lead 1: [Email](mailto:email@example.com)
-- Team Lead 2: [Email](mailto:email@example.com)
+- Project Manager: [Sterling Beakley](mailto:sterling@tamu.edu)
+- AVI Team Lead: [Micheal Guarnery](mailto:mguarnery@tamu.edu)
+- Repo Manager: [Aiden Kampwerth](mailto:kampwerthaiden@tamu.edu)
