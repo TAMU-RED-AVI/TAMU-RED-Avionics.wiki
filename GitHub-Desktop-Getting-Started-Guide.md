@@ -1,6 +1,4 @@
-# Basic Guide to Installing and Using GitHub Desktop on a Windows Machine
-
-## Overview
+# Overview
 
 GitHub Desktop simplifies the process of working with GitHub repositories on your local machine. This guide is intended for Windows users who are new to GitHub or GitHub Desktop and provides a walk-through for installation and basic usage.
 
