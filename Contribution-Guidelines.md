@@ -2,6 +2,8 @@
 
 Welcome to the contribution guidelines page! Whether you're a newcomer or a seasoned veteran, we're delighted you're interested in contributing to our project. This guide outlines how you can contribute effectively and responsibly.
 
+---
+
 ## Table of Contents
 
 1. [Code of Conduct](#code-of-conduct)
@@ -12,6 +14,8 @@ Welcome to the contribution guidelines page! Whether you're a newcomer or a seas
 6. [Documentation](#documentation)
 7. [Testing](#testing)
 8. [Review Process](#review-process)
+
+---
 
 ## Code of Conduct
 
