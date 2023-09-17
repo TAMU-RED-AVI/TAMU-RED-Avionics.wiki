@@ -84,3 +84,112 @@ GitHub Desktop simplifies the process of working with GitHub repositories on you
 Congratulations, you've just installed GitHub Desktop, cloned a repository, made and committed changes, and learned how to push and pull changes.
 
 # Arduino
+
+Welcome to the Getting Started guide for Arduino! This page aims to provide you with all the basic information you need to get your Arduino up and running. Arduino is an open-source electronics platform based on easy-to-use hardware and software, and it's perfect for anyone new to electronics and programming.
+
+---
+
+## Table of Contents
+
+1. [Prerequisites](#prerequisites)
+2. [Installing Arduino IDE](#installing-arduino-ide)
+3. [Connecting Your Arduino](#connecting-your-arduino)
+4. [First Arduino Sketch](#first-arduino-sketch)
+5. [Uploading the Code](#uploading-the-code)
+6. [Understanding the Code](#understanding-the-code)
+7. [Common Errors](#common-errors)
+8. [Next Steps](#next-steps)
+9. [Resources](#resources)
+
+---
+
+## Prerequisites
+
+- An Arduino board (e.g., Arduino Uno, Arduino Mega)
+- A USB cable (usually A to B for Arduino Uno)
+- A computer with a compatible operating system (Windows/Mac/Linux)
+- Basic understanding of programming concepts (optional but helpful)
+
+---
+
+## Installing Arduino IDE
+
+1. **Download**: Visit the [Arduino website](https://www.arduino.cc/en/Main/Software) to download the Arduino IDE suited for your OS.
+  
+2. **Install**: Open the downloaded installer and follow the installation steps.
+
+3. **Launch**: Open the Arduino IDE after installation is complete.
+
+---
+
+## Connecting Your Arduino
+
+1. **Connect**: Plug in your Arduino board to your computer using the USB cable.
+
+2. **Driver Installation**: For some boards, you might have to install drivers. Follow the on-screen instructions.
+
+3. **Port Selection**: Go to `Tools > Port` and select the COM port that the Arduino is connected to.
+
+---
+
+## First Arduino Sketch
+
+1. **Open**: In Arduino IDE, go to `File > Examples > 01.Basics > Blink`.
+
+2. **Read**: Take a moment to read the comments in the code to understand what it does.
+
+---
+
+## Uploading the Code
+
+1. **Verify**: Click on the "Check Mark" button at the top-left corner to compile your code.
+
+2. **Upload**: Click on the "Right Arrow" button beside the verify button to upload your code to the Arduino board.
+
+3. **Success**: You should see the onboard LED blinking if the upload was successful.
+
+---
+
+## Understanding the Code
+
+- `setup()`: This function runs once when you power up or reset the Arduino.
+  
+- `loop()`: This function runs over and over again forever.
+
+- `digitalWrite()`: This function sets the pin to HIGH or LOW (ON or OFF).
+
+- `delay()`: Pauses the program for an amount of time, specified in milliseconds.
+
+---
+
+## Common Errors
+
+1. **Port Not Selected**: Make sure you have selected the correct COM port.
+  
+2. **Incorrect Board**: Make sure the correct Arduino board is selected under `Tools > Board`.
+
+3. **Upload Errors**: If you see any errors during upload, double-check your connections and drivers.
+
+---
+
+## Next Steps
+
+- Experiment with different built-in examples.
+- Try using different components like buttons, sensors, and motors.
+- Create your own Arduino projects.
+
+---
+
+## Resources
+
+- [Arduino Official Documentation](https://www.arduino.cc/en/Guide/HomePage)
+- [Arduino Forum](https://forum.arduino.cc/)
+- [Online Arduino Courses](https://www.coursera.org/courses?query=arduino)
+
+---
+
+Now you are ready to embark on your Arduino journey! Have fun experimenting and building!
+
+---
+
+# Visual Studio
