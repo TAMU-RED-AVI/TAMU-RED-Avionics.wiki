@@ -11,8 +11,6 @@ GitHub Desktop simplifies the process of working with GitHub repositories on you
 6. [Pushing Changes](#pushing-changes)
 7. [Pulling Changes](#pulling-changes)
 
----
-
 ## Installation
 
 1. **Download Installer**: Navigate to the [GitHub Desktop download page](https://desktop.github.com/) and download the installer for Windows.
