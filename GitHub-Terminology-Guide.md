@@ -60,3 +60,13 @@ The term **remote** refers to a version of your repository that is hosted on a s
 
 ## Master/Main Branch
 The **master** or
+
+---
+
+Feel free to refer back to this glossary as needed while you're working on the project. If there are terms you encounter that aren't explained here, don't hesitate to add them or ask for clarification.
+
+Knowing these terms will help you navigate GitHub more efficiently and will facilitate smoother communication within the team. If you have any questions or feel that important terms are missing, feel free to update this guide or reach out to team leads for clarification.
+
+---
+
+I hope this terminology guide helps you and your team in collaborating more effectively on GitHub!
