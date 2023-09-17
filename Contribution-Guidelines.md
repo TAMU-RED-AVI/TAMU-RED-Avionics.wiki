@@ -19,7 +19,7 @@ Welcome to the contribution guidelines page! Whether you're a newcomer or a seas
 
 ## Code of Conduct
 
-Firstly, please review our [Code of Conduct](Code-of-Conduct.md). By participating in this project, you are expected to uphold this code.
+Firstly, please review our [Code of Conduct](Code-of-Conduct). By participating in this project, you are expected to uphold this code.
 
 ---
 
@@ -30,7 +30,7 @@ Firstly, please review our [Code of Conduct](Code-of-Conduct.md). By participati
 - Clone the repository to your local machine.
 - Create a new branch from `main` for your work.
 
-For more information on getting started, check our [Getting Started Guide](Getting-Started).
+For more information on getting started, check our [Getting Started Guide](GitHub Desktop Getting Started Guide).
 
 ---
 
