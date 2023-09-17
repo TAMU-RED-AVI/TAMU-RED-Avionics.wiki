@@ -27,12 +27,12 @@ For information on how to contribute to this repository, please check out the [C
 ---
 
 ## Code Standards
-Our code standards and best practices are outlined in the [Code Standards](Code-Standards.md) page. Adhering to these standards ensures maintainable and readable code.
+Our code standards and best practices are outlined in the [Code Standards](Code-Standards) page. Adhering to these standards ensures maintainable and readable code.
 
 ---
 
 ## Branching Strategy
-To understand our approach to version control and branching, please refer to the [Branching Strategy](Branching-Strategy.md) page. It also includes information on branch name patterns and when to create a new branch.
+To understand our approach to version control and branching, please refer to the [Branching Strategy](Branching-Strategy) page. It also includes information on branch name patterns and when to create a new branch.
 
 ---
 
