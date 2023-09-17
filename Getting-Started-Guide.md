@@ -2,6 +2,8 @@
 
 GitHub Desktop simplifies the process of working with GitHub repositories on your local machine. This guide is intended for Windows users who are new to GitHub or GitHub Desktop and provides a walk-through for installation and basic usage.
 
+---
+
 ## Table of Contents
 1. [Installation](#installation)
 2. [Setting Up GitHub Desktop](#setting-up-github-desktop)
@@ -10,6 +12,8 @@ GitHub Desktop simplifies the process of working with GitHub repositories on you
 5. [Committing Changes](#committing-changes)
 6. [Pushing Changes](#pushing-changes)
 7. [Pulling Changes](#pulling-changes)
+
+---
 
 ## Installation
 
