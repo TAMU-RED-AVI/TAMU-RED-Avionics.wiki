@@ -66,7 +66,7 @@ Individuals found to be in violation of this Code of Conduct may face repercussi
 
 ## Contact
 
-For any questions or to report violations, please contact [Project Maintainers](mailto:example@example.com).
+For any questions or to report violations, please contact [Project Maintainers](mailto:sterling@tamu.edu).
 
 ---
 
