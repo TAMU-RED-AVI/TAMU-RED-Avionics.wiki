@@ -1,3 +1,5 @@
+# TAMU RED Avionics Subteam Wiki
+
 Welcome to the Wiki of the TAMU RED Avionics Subteam's Data Collection Repository. Here, you'll find information on how to get started, how to contribute, coding standards, and other guidelines.
 
 ---
