@@ -22,7 +22,7 @@ To get started with the project, please follow the instructions detailed in the 
 ---
 
 ## Contribution Guidelines
-For information on how to contribute to this repository, please check out the [Contribution Guidelines](Contribution-Guidelines.md) page.
+For information on how to contribute to this repository, please check out the [Contribution Guidelines](Contribution-Guidelines) page.
 
 ---
 
