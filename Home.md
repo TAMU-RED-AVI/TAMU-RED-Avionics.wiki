@@ -17,7 +17,7 @@ Welcome to the Wiki of the TAMU RED Avionics Subteam's Data Collection Repositor
 ---
 
 ## Getting Started
-To get started with the project, please follow the instructions detailed in the [Getting Started](Getting-Started.md) page.
+To get started with the project, please follow the instructions detailed in the [Getting Started](GitHub-Desktop-Getting-Started-Guide.md) page.
 
 ---
 
