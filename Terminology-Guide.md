@@ -1,8 +1,6 @@
 # Overview
 Welcome to the terminology guide page of our wiki! Understanding the terminology is crucial for effective collaboration in any software project, especially when using version control systems like Git and platforms like GitHub. This guide provides a basic glossary of terms you'll encounter while working on our project.
 
----
-
 ## Table of Contents
 - [Repository](#repository)
 - [Clone](#clone)
@@ -19,8 +17,6 @@ Welcome to the terminology guide page of our wiki! Understanding the terminology
 - [Master/Main Branch](#mastermain-branch)
 - [Tag](#tag)
 - [Actions](#actions)
-
----
 
 ## Repository
 A **repository**, or "repo", is a project's folder. A GitHub repository contains all of the project files and the entire revision history. Repositories can be public or private.
