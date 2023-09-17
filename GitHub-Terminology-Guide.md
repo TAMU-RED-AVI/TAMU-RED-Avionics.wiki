@@ -59,7 +59,16 @@ An **issue** is a note in the repository regarding bugs, enhancements, tasks, an
 The term **remote** refers to a version of your repository that is hosted on a server, most often GitHub. Your local clone of this remote repository is, confusingly, also called "remote".
 
 ## Master/Main Branch
-The **master** or
+
+The **master** or **main** branch is the default branch for the repository. This is the branch that is automatically created when you initialize a new repository. It serves as the primary branch where the source code of the HEAD always reflects the production-ready state.
+
+## Tag
+
+A **tag** is a marker pointing to a specific commit. Tags are typically used to capture a point in history, often used to mark release versions. For example, you may tag the repository's state when you release different versions of your software.
+
+## Actions
+
+**GitHub Actions** are automated tasks that you can set up in your repository to build, test, package, or deploy your code. They can be triggered by various events like pushing code, creating issues, or making pull requests. This automation tool helps streamline your workflow, from simple tasks like sending notification emails to complex build pipelines.
 
 ---
 
